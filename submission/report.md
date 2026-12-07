@@ -12,7 +12,11 @@
   - *Đoạn chớp mắt / mở miệng ngắn (`75..80`, `126..154`):* Sau khi rà soát lại biên từng frame trên CVAT, các đoạn không đủ ngưỡng (`< 16` frame cho `eyes_closed` hoặc `< 30` frame cho `yawn`) được đặt event về `false`.
   - *Ảnh thật LaPa (`g03-c1r_lapa_8604096936_0.jpg`):* Gán 1 box `face` theo tâm mặt `(740, 800)` trong `data/README_day21-g03.md`; các điểm bị che khuất hoàn toàn ở `longmaytrai` và `moitrong` được giữ nguyên ID ở trạng thái `outside` kèm `visibility_reason`.
 - **`g03-c2` (`Tuan-Bach`):**
-  - *[TODO: Điền ca khó của `c2` — ví dụ clip `simulated_gray`, ảnh LaPa bị che (`occlusion`), điểm `occluded`/`outside` và cách xử lý.]*
+  - *Đoạn mặt bị che/khuất hoàn toàn (`53..63`, 11 frame, `simulated_gray`):* Đặt các trường trạng thái về `unknown` kèm `review_reason=occlusion` và `can_review=true` để không nội suy sai qua đoạn mất mặt.
+  - *Biên sự kiện nhìn điện thoại (`99..154`, 56 frame):* Lượt `before` ngắt `phone_event=false` sớm ở frame `128` (gây lỗi `EVENT_DURATION` 29 frame và `EVENT_STATE_CONFLICT` trên `128..154`); ở lượt `after` đã kéo `phone_event=true` đủ đến `154` và đặt `false` tại `155` (`end+1`).
+  - *Chớp mắt ngắn (`352..356`, 5 frame):* Giữ `gaze=unknown` + `review_reason=occlusion` trong đoạn nhắm mắt và trả `gaze=road` ngay từ `357..479` (lượt `before` bị giữ `gaze=unknown` kéo dài đến hết clip).
+  - *Ảnh thật LaPa (`g03-c2r_lapa_11895262983_1.jpg`) và gộp nhóm:* Gán 1 box `face` theo tâm `(370, 442)` (`face_uid=g03-c2r-drv`), gộp `face` + 7 skeleton vào cùng `group_id=1` trên cả 4 ảnh (xóa 4 lỗi `BAD_GROUP`); hai cụm `longmaytrai`/`longmayphai` bị che được ước lượng `occluded` kèm `visibility_reason` (còn 2 cờ `review` `VISIBILITY_MIN`). Tổng thể `c2` giảm từ **`6 error, 10 review` → `0 error, 2 review`**.
+  - *Bản độc lập `g03-c1-r2` (`Tuan-Bach`, `exports/overlap/`):* Gán độc lập 480 frame + 3 ảnh tổng hợp; xử lý nhắm mắt hợp lệ `18..33` (16 frame → `true`), nhắm mắt đúng 15 frame `71..85` (`= 0,50 s`, `f86` đã mở nửa mắt → `false`), mắt bất đối xứng `188..274` (`eye=unknown`, `review_reason=asymmetric`) và sự kiện chạm biên cuối `466..479` (14 frame → `true`, `review_reason=partial_event`), đạt **`0 error, 1 review` (`pending`)**.
 - **`g03-c3` (`hungvu208`):**
   - *[TODO: Điền ca khó của `c3` — ví dụ clip `occlusion`, ảnh LaPa há miệng/biểu cảm mạnh, cách đặt `occluded` và `review_reason`.]*
 
