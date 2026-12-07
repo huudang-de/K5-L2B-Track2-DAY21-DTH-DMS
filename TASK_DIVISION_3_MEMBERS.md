@@ -1,6 +1,6 @@
 # Kế hoạch chia việc chi tiết cho nhóm 3 người — Day 21 DMS Lab
 
-Repo nhóm: https://github.com/huudang-de/K5-Track2-Day21-DMS  
+Repo nhóm: https://github.com/huudang-de/K5-L2B-Track2-DAY21-DTH-DMS  
 Tài liệu gốc: [STUDENT_LAB.md](STUDENT_LAB.md) · [CHECKPOINTS.md](CHECKPOINTS.md) · [SUBMISSION.md](SUBMISSION.md) · [RULES.md](RULES.md)
 
 ---
@@ -32,8 +32,8 @@ Mỗi người làm trên máy của mình:
 
 1. **Clone repo & cấu hình Git (email noreply):**
    ```sh
-   git clone https://github.com/huudang-de/K5-Track2-Day21-DMS.git
-   cd K5-Track2-Day21-DMS
+   git clone https://github.com/huudang-de/K5-L2B-Track2-DAY21-DTH-DMS.git
+   cd K5-L2B-Track2-DAY21-DTH-DMS
    git config user.name "TEN_HIEN_THI"
    git config user.email "EMAIL_NOREPLY_GITHUB"
    ```
@@ -107,4 +107,4 @@ Mỗi người làm trên máy của mình:
 - [ ] `submission/qc/review_log.csv` có ít nhất 3 dòng đã review đủ `status`, `decision`, `evidence_ref`.
 - [ ] `submission/qc/agreement.json`, `submission/qc/qc_form.csv`, `submission/qc/qc_summary.json` đầy đủ và nhất quán với số liệu trong `submission/report.md`.
 - [ ] `submission/README.md` có đủ lệnh chạy lại, phiên bản công cụ và **bảng đóng góp đủ cả 3 thành viên**.
-- [ ] Đã gắn tag `day21-submission` trên fork public `https://github.com/huudang-de/K5-Track2-Day21-DMS` và nộp link qua LMS trước **23:59**.
+- [ ] Đã gắn tag `day21-submission` trên fork public `https://github.com/huudang-de/K5-L2B-Track2-DAY21-DTH-DMS` và nộp link qua LMS trước **23:59**.
