@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g03-c1,all,pass,,0 SCHEMA_ENUM/MISSING_FIELD/EYE_AGGREGATE_MISMATCH in reports/after (480/480 visible frames valid),hungvu208,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c1,all,pass,,eye thresholds checked; overlap eye_right agreement 98.96% and eye_left disagreements (78f) adjudicated per §4.1,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A3,g03-c1,all,pass,,no occlusion violations in reports/after (fatigue scenario synthetic_rgb),hungvu208,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c1,all,pass,,modality=synthetic_rgb recorded honestly in clips.csv (no gray-as-NIR),hungvu208,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c1,all,fail,REVIEW_FLAG-c0fbb81fbc;REVIEW_FLAG-8844057c7d,minor non-critical review flags remaining at frames 18 and 20..22 (review_reason=asymmetric without can_review=true); logged in review_log.csv,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c1,all,pass,BAD_GROUP-57f656d5e1;BAD_GROUP-eef6810b44;BAD_GROUP-66e1a87512,before BAD_GROUP fixed on CVAT; 3/3 synthetic images grouped with 7 clusters and 50 IDs (0 errors in reports/after),hungvu208,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c1,all,pass,,"overlap c1 vs c1-r2 landmark agreement 149/150 within +-5px (99.33%, NME=0.0038; 1 coord diff at f00191)",hungvu208,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c1,all,pass,,"driver role/id verified; license=CC0-synthetic, permission_ref=perm-synth-0001",hungvu208,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c1,all,pass,,0 EVENT_RANGE issues; all events inside clip frames 0..479,hungvu208,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c1,all,pass,EVENT_DURATION-ccb9f4d245;EVENT_DURATION-2e7c6cb4d1;EVENT_DURATION-b63ac5c9dc;EVENT_DURATION-b8dfad5dea,all 4 before EVENT_DURATION errors fixed on CVAT; confirmed event eyes_closed 18..33 is 16 frames (>=16 threshold),hungvu208,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c1,all,pass,,"event boundary eyes_closed 18..33 matches overlap c1-r2 exactly (start_err=0, end_err=0, tIoU=1.0)",hungvu208,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c1,all,pass,,"overlap event agreement TP=1, FP=0, FN=0, F1=1.0",hungvu208,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c1,all,pass,,0 EVENT_OVERLAP issues; CVAT saved and re-exported cleanly,hungvu208,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c1,all,fail,EVENT_DURATION-e86fe7f212;EVENT_UNKNOWN-85d6af2f74,clip-end 466..479 properly pending (false_positive); minor EVENT_UNKNOWN at frame 20 (asymmetric eye=unknown while event=true) confirmed in review_log.csv,hungvu208,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c1,all,pass,,work/after/events.csv normalized directly from exports/after/ under guideline dms-lab-v1.1,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c1r,all,pass,BAD_GROUP-b132251fd5,before BAD_GROUP fixed on CVAT; 1 face box + 7 clusters + 50 IDs in group 4 (0 errors in reports/after),hungvu208,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c1r,all,pass,,50 points placed on target face per data/README_day21-g03.md; 0 INVALID_COORD/OUT_OF_FRAME_VISIBLE,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c1r,all,pass,,"role=driver; LaPa-non-commercial-teaching permission_ref=lapa-licence-teaching, no images committed",hungvu208,2026-12-07,1cd8a9d3deb2
+A,A1,g03-c2,all,pass,,0 SCHEMA_ENUM/MISSING_FIELD/EYE_AGGREGATE_MISMATCH in reports/after (480/480 visible frames valid),hungvu208,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c2,all,pass,,eye states valid across 480 frames; 0 EYE_AGGREGATE_MISMATCH in reports/after,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A3,g03-c2,all,pass,UNKNOWN_NO_REASON-82e90da30f;UNKNOWN_NO_REASON-8115719995,"before UNKNOWN_NO_REASON on occluded/unknown segments (53..63, 352..479) fixed on CVAT with review_reason=occlusion and can_review=true",hungvu208,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c2,all,pass,,modality=simulated_gray recorded honestly in clips.csv (never labelled as NIR),hungvu208,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c2,all,pass,,0 REVIEW_FLAG and 0 UNKNOWN_NO_REASON in reports/after,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c2,all,pass,BAD_GROUP-3a40a16009;BAD_GROUP-a739534a2f;BAD_GROUP-3d2fb3c03b,"before BAD_GROUP fixed on CVAT; 3/3 synthetic images grouped (face_uid=g03-c2-drv, 7 clusters, 50 IDs each)",hungvu208,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c2,all,pass,,0 INVALID_COORD/OUT_OF_FRAME_VISIBLE across 150 points in reports/after,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c2,all,pass,,"driver role/id verified; license=CC0-synthetic, permission_ref=perm-synth-0001",hungvu208,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c2,all,pass,,0 EVENT_RANGE issues; phone event 99..154 inside frames 0..479,hungvu208,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c2,all,pass,EVENT_DURATION-02c0e1fa36,before 29-frame phone error fixed on CVAT; phone event 99..154 is 56 frames (>=30 threshold),hungvu208,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c2,all,pass,EVENT_STATE_CONFLICT-895a970b15,"before boundary truncation at frame 127 fixed on CVAT (true at 99, false at 155 matching gaze=phone 99..154)",hungvu208,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c2,all,pass,,0 EVENT_STATE_CONFLICT or missed/extra events in reports/after,hungvu208,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c2,all,pass,,0 EVENT_OVERLAP issues; CVAT saved and re-exported cleanly,hungvu208,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c2,all,pass,,unknown/occluded segments 53..63 and 352..479 handled cleanly; 0 EVENT_UNKNOWN in reports/after,hungvu208,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c2,all,pass,,work/after/events.csv normalized directly from exports/after/ under guideline dms-lab-v1.1,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c2r,all,pass,BAD_GROUP-b49e41ad68;VISIBILITY_MIN-45d258704e;VISIBILITY_MIN-f8e34d69b5,"before BAD_GROUP fixed (group 1, face_uid=g03-c2r-drv); VISIBILITY_MIN on eyebrows adjudicated false_positive (occluded + visibility_reason=sunglasses)",hungvu208,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c2r,all,pass,,50 points placed on target face per data/README_day21-g03.md; occluded eyebrow points estimated from facial geometry,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c2r,all,pass,,"role=driver; LaPa-non-commercial-teaching permission_ref=lapa-licence-teaching, no images committed",hungvu208,2026-12-07,1cd8a9d3deb2
+A,A1,g03-c3,all,pass,EYE_AGGREGATE_MISMATCH-a4726c523d,"before EYE_AGGREGATE_MISMATCH at 174..192 fixed on CVAT (eye=unknown matching left=unknown, right=open); 0 state errors in reports/after",hungvu208,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c3,all,pass,,eye thresholds and aggregation verified across 480 frames; 0 EYE_AGGREGATE_MISMATCH in reports/after,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A3,g03-c3,all,pass,,"occluded segments (174..192, 228..254, 296..329, 360..394) marked unknown with review_reason and can_review=true",hungvu208,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c3,all,pass,,modality=synthetic_rgb recorded honestly in clips.csv,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c3,all,pass,REVIEW_FLAG-7e798f2136;REVIEW_FLAG-457236e963;REVIEW_FLAG-dd1b39ed88;REVIEW_FLAG-8e4448ebdb;REVIEW_FLAG-c2a8b31b21,all 5 before REVIEW_FLAG items fixed on CVAT (can_review=true); 0 REVIEW_FLAG in reports/after,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c3,all,pass,BAD_GROUP-e27de02bb4;BAD_GROUP-3414ffdec5;BAD_GROUP-7c3977abd7,"before BAD_GROUP fixed on CVAT; 3/3 synthetic images grouped (face_uid=g03-c3-drv, groups 8/9/10, 7 clusters, 50 IDs)",hungvu208,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c3,all,pass,,0 INVALID_COORD/OUT_OF_FRAME_VISIBLE across 150 points in reports/after,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c3,all,pass,,"driver role/id verified; license=CC0-synthetic, permission_ref=perm-synth-0001",hungvu208,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c3,all,pass,,0 EVENT_RANGE issues; yawn 55..84 and pending eyes_closed 472..479 inside 0..479,hungvu208,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c3,all,pass,,yawn 55..84 is 30 frames (>=30 threshold); clip-end eyes_closed 472..479 (8 frames) properly pending,hungvu208,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c3,all,pass,,yawn 55..84 boundaries consistent with mouth=yawn; 0 EVENT_STATE_CONFLICT in reports/after,hungvu208,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c3,all,pass,EVENT_STATE_CONFLICT-0cd08424ce,before missing clip-end eyes_closed_event 472..479 fixed on CVAT; 0 EVENT_STATE_CONFLICT in reports/after,hungvu208,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c3,all,pass,,0 EVENT_OVERLAP issues; CVAT saved and re-exported cleanly,hungvu208,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c3,all,pass,EVENT_DURATION-bdbab9a9af,clip-end eyes_closed 472..479 marked true + review_reason=partial_event + can_review=true -> accepted pending per §4.2,hungvu208,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c3,all,pass,,work/after/events.csv normalized directly from exports/after/ under guideline dms-lab-v1.1,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c3r,all,pass,BAD_GROUP-a3e8a36884,"before BAD_GROUP fixed on CVAT (group 11, face_uid=g03-c3r-drv, 7 clusters, 50 IDs); 0 errors in reports/after",hungvu208,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c3r,all,pass,,50 points placed on target expressive face per data/README_day21-g03.md; 0 INVALID_COORD/OUT_OF_FRAME_VISIBLE,hungvu208,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c3r,all,pass,MISSING_DRIVER-34f6d42d61,before MISSING_DRIVER (role=passenger) fixed to role=driver + face_uid=g03-c3r-drv; LaPa license verified,hungvu208,2026-12-07,1cd8a9d3deb2
